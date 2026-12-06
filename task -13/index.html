@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Users Posts</title>
+</head>
+
+<body>
+
+    <section class="posts py-20 bg-slate-100 min-h-screen">
+
+        <div class="container mx-auto px-4 space-y-5">
+
+            <!-- Search -->
+            <div class="bg-white p-5 rounded-2xl shadow-sm space-y-4">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search..."
+                    class="w-full border border-slate-200 rounded-xl p-3 outline-none focus:border-sky-500"
+                >
+
+               
+                <select
+                    id="filterType"
+                    class="w-full border border-slate-200 rounded-xl p-3 outline-none"
+                >
+                    <option value="all">Search All</option>
+                    <option value="users">Users</option>
+                    <option value="posts">Posts</option>
+                    <option value="comments">Comments</option>
+                </select>
+
+                
+                <select
+                    id="tagFilter"
+                    class="w-full border border-slate-200 rounded-xl p-3 outline-none"
+                >
+                    <option value="all">All Tags</option>
+                </select>
+
+                
+                <button
+                    id="resetBtn"
+                    class="bg-slate-800 text-white px-6 py-3 rounded-xl hover:bg-slate-700 cursor-pointer"
+                >
+                    Reset
+                </button>
+
+            </div>
+
+            <div id="postsContainer" class="space-y-5"></div>
+
+        </div>
+
+    </section>
+
+    <script type="module" src="./scripts/main.js"></script>
+
+</body>
+</html>
